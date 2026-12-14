@@ -30,7 +30,7 @@ python -B -m unittest discover -s tests -v
 python scripts/verify_results.py
 ```
 
-The 18 tests cover source integrity, workspace isolation, model dimensions, parameter counts, residual behavior and selected covariance transformation properties. They passed on the original Linux workstation with CUDA disabled. All 18 tests passed locally on Linux. Cross-platform CI is configured for Linux, Windows and macOS; public-release CI verification remains pending. The portable test environment is not a validated replacement for the original training environment.
+The 18 tests cover source integrity, workspace isolation, model dimensions, parameter counts, residual behavior and selected covariance transformation properties. They passed on the original Linux workstation with CUDA disabled. All 18 tests passed locally on Linux. GitHub Actions successfully verified the automated tests and publication checksums on Linux, Windows and macOS. The portable test environment is not a validated replacement for the original training environment.
 
 ## Original experimental environment
 
