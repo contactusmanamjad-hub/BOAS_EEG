@@ -1,0 +1,7 @@
+contrast,seeds,mean_gain_pp,sample_sd_pp,improved
+L1 minus L0,5,1.46415977,0.486426842,5
+L1 minus L2,5,1.78934069,0.2144534799,5
+L1 minus Multiscale CNN,5,0.4611198868,0.7751077514,4
+Residual BiGRU minus MLP,5,3.953592376,0.3230072282,5
+Gated BiGRU minus Residual BiGRU,2,0.05979691645,0.01185306091,2
+Transition variant minus Residual BiGRU,2,0.08698109427,0.06576180909,2

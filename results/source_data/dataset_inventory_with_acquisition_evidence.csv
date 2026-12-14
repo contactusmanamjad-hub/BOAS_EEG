@@ -1,0 +1,8 @@
+dataset,participants,recordings,epochs,native_hz,processed_hz,source_reference,selected_montage,native_rate_evidence
+BOAS,100,128,119759,256,128,M1 (left mastoid),"Six PSG EEG channels, as recorded",128 audited PSG sidecars; EEGReference is the reported acquisition metadata
+ANPHY,29,29,24193,1000,128,Not established,TP9/TP10 proxy (recon.),Curated earlier acquisition audits; not independently recoverable from registered signal metadata
+EESM17,9,9,7409,200,128,Cz,Cz to mastoids (recon.),Curated earlier acquisition audits; not independently recoverable from registered signal metadata
+EESM23,10,17,13598,250,128,Average,Avg. to M1/M2 (recon.),Archived session inventory: 17 selected sessions at 250 Hz
+ISRUC_III,10,10,8889,200,128,Selected cross-mastoid derivations,"Cross-mastoid, direct",Curated earlier acquisition audits; not independently recoverable from registered signal metadata
+RichSleep,24,24,29352,200,128,Selected cross-mastoid derivations,"Cross-mastoid, direct",Curated earlier acquisition audits; not independently recoverable from registered signal metadata
+Surrey,19,19,26619,128 (11); 256 (8),128,Selected cross-mastoid derivations,"Cross-mastoid, direct",Curated earlier acquisition audits; not independently recoverable from registered signal metadata

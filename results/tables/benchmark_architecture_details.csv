@@ -1,0 +1,23 @@
+Model,Component,Configuration
+CNN,Conv filters / kernels / strides,"32,64,128 / 15,9,7 / 1,1,1"
+CNN,Pooling / activation,"Max 2/2 after first two blocks; global average; BN, GELU"
+CNN,Classifier / dropout,1x1 conv 128-64-5; 0.40
+CNN-BiGRU,Temporal / classifier,"Frozen CNN; 1 bidirectional GRU, 64/direction; residual 128-64-5, GELU, dropout 0.15"
+TinySleepNet,Conv filters / kernels / strides,"128,128,128,128 / 64,8,8,8 / 8,1,1,1"
+TinySleepNet,Pooling / BN / activation,"SAME max 8/8 then 4/4; eps 0.001, momentum 0.01; ReLU"
+TinySleepNet,Temporal / classifier,"1 peephole LSTM, 128 units; linear 128-5; dropout 0.5"
+DeepSleepNet,Small branch filters / kernels / strides,"64,128,128,128 / 64,8,8,8 / 8,1,1,1"
+DeepSleepNet,Large branch filters / kernels / strides,"64,128,128,128 / 512,6,6,6 / 64,1,1,1"
+DeepSleepNet,Pooling / BN / activation,"SAME max small 8/8 then 4/4; large 4/4 then 2/2; eps 1e-5, momentum 0.001; ReLU"
+DeepSleepNet,Temporal / classifier,"2 peephole LSTM layers per direction, 512 units; residual projection 1024; linear 1024-5; dropout 0.5"
+Tiny / Deep,Peephole initialization,Zero recurrent states and peephole weights; zero input bias; forget offset +1
+SleepDG,Conv filters / kernels / strides,"64,128,256,512 / 63,9,9,9 / 8,1,1,1"
+SleepDG,Pooling / activation,"Max 9/2 padding 4 after each block; global average; BN, GELU"
+SleepDG,Transformer,1 layer; 8 heads; embedding and MLP 512; learnable positions up to 20; pre-LN; eps 1e-6
+SleepDG,Projection / classifier,512-512-5; dropout and attention dropout 0.1; no reconstruction or domain loss
+CNN,Training / scheduler,"Batch 32 epochs; sequence 1; ReduceLROnPlateau patience 2, factor 0.5, min LR 1e-06"
+CNN--BiGRU,Training / scheduler,"Batch 1 contiguous segments; sequence variable; ReduceLROnPlateau patience 2, factor 0.5, min LR 1e-06"
+TinySleepNet,Training / scheduler,"Batch 16 sequences; sequence 20; ReduceLROnPlateau patience 3, factor 0.5, min LR 1e-07"
+DeepSleepNet (pretraining),Training / scheduler,"Batch 128 epochs; sequence 1; ReduceLROnPlateau patience 3, factor 0.5, min LR 1e-07"
+DeepSleepNet (frozen),Training / scheduler,"Batch 16 sequences; sequence 25; ReduceLROnPlateau patience 3, factor 0.5, min LR 1e-07"
+SleepDG backbone,Training / scheduler,"Batch 16 sequences; sequence 20; ReduceLROnPlateau patience 3, factor 0.5, min LR 1e-07"

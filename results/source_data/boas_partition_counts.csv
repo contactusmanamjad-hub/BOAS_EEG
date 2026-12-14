@@ -1,0 +1,5 @@
+split,participants,recordings,epochs
+train,70,92,85527
+validation,15,19,17187
+test,15,17,17045
+total,100,128,119759

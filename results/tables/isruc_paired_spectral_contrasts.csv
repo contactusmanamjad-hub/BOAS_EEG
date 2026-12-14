@@ -1,0 +1,11 @@
+condition,feature,participants,median_difference_pp
+raw,slow_frontal,9,13.305665
+raw,delta_frontal,9,8.8479739
+raw,delta_central,9,8.8990475
+raw,sigma_central,9,-1.1533733
+raw,delta_all,9,8.6797338
+partial,slow_frontal,8,12.421549
+partial,delta_frontal,8,7.6817036
+partial,delta_central,8,8.638224
+partial,sigma_central,8,-1.2209762
+partial,delta_all,8,9.1773432

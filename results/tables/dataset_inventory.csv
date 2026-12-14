@@ -1,0 +1,8 @@
+Dataset,Participants,Rec.,Epochs,Native Hz,EEG derivation
+BOAS,100,128,119759,256,Six PSG EEG (M1 reported)
+ANPHY,29,29,24193,1000,TP9/TP10 proxy (recon.)
+EESM17,9,9,7409,200,Cz to mastoids (recon.)
+EESM23,10,17,13598,250,Avg. to M1/M2 (recon.)
+ISRUC III,10,10,8889,200,"Cross-mastoid, direct"
+RichSleep,24,24,29352,200,"Cross-mastoid, direct"
+Surrey,19,19,26619,128 (11); 256 (8),"Cross-mastoid, direct"

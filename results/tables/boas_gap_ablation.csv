@@ -1,0 +1,3 @@
+Population,Recordings,Epochs,Aware accuracy (%),Aware macro-F1 (%),Unaware accuracy (%),Unaware macro-F1 (%),Aware minus unaware F1 (pp)
+All held-out,17,17045,88.84 (0.45),79.22 (0.60),88.84 (0.44),79.23 (0.60),-0.00 (0.01)
+Recordings with gaps,5,4967,89.80 (0.61),79.08 (0.97),89.80 (0.60),79.10 (0.97),-0.02 (0.05)

@@ -1,0 +1,9 @@
+contrast,label,gain_pp,conditional_ci_low_pp,conditional_ci_high_pp,improved,worsened,unchanged,participants,cohorts_improved,statistical_source,historical_holm_p
+bigru_partial_vs_raw,BiGRU partial vs. raw,2.739129888,1.777933399,3.738188405,71,30,0,101,6,E14.1 historical family (non-DeepSleepNet contrast),0.96875
+bigru_partial_vs_full,BiGRU partial vs. full,3.025727456,2.300215442,3.690305443,93,8,0,101,6,E14.1 historical family (non-DeepSleepNet contrast),0.96875
+cnn_partial_vs_raw,CNN partial vs. raw,2.233326563,1.555641354,2.934924015,74,27,0,101,5,E14.1 historical family (non-DeepSleepNet contrast),0.96875
+bigru_vs_cnn_partial,BiGRU vs. CNN (partial),4.539583418,3.894510881,5.117720137,99,2,0,101,6,E14.1 historical family (non-DeepSleepNet contrast),0.96875
+proposed_vs_cnn_raw,BiGRU partial vs. CNN raw,6.772909981,6.200067856,7.347121374,100,1,0,101,6,E14.1 historical family (non-DeepSleepNet contrast),0.96875
+bigru_vs_tiny_partial,BiGRU vs. TinySleepNet (partial),5.977882495,4.390434209,7.582052638,75,26,0,101,6,E14.1 historical family (non-DeepSleepNet contrast),0.96875
+bigru_vs_sleepdg_partial,BiGRU vs. SleepDG (partial),4.436886202,3.380864485,5.481013078,88,13,0,101,6,E14.1 historical family (non-DeepSleepNet contrast),0.96875
+bigru_matched_vs_frozen,BiGRU vs. selected DeepSleepNet (partial),0.5796435509,-0.5165705262,1.659960416,58,43,0,101,4,E14.6 selected checkpoint; no adjusted test,

@@ -1,0 +1,11 @@
+Component,Setting,Value
+CNN encoder,Conv1D widths,6 → 32 → 64 → 128
+CNN encoder,Kernel sizes,"15, 9, 7"
+CNN encoder,Pooling,Max pool 2 (first two); adaptive average pool 1
+CNN head,Widths / dropout,128 → 64 → 5 / 0.40
+Temporal branch,BiGRU,"1 layer, 64 units per direction"
+Temporal head,Widths / dropout,128 → 64 → 5 / 0.15
+Temporal branch,Output,Add residual to frozen CNN logits
+Alignment,Full / partial,A = source root × inverse donor root; (I + A)/2
+Temporal geometry,Split criterion,Index not consecutive or |onset step − 30 s| > 0.25 s
+CNN + BiGRU,Parameters,170986

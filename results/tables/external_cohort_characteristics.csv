@@ -1,0 +1,7 @@
+dataset,recordings,participants,epochs,Wake_pct,N1_pct,N2_pct,N3_pct,REM_pct,transition_edges_pct,sequence_breaks,native_hz,source_reference,selected_montage,processed_hz,native_rate_evidence
+ANPHY,29,29,24193,18.344149,9.9450254,40.813458,18.39375,12.503617,13.917398,0,1000,Not established,TP9/TP10 proxy (recon.),128,Curated earlier acquisition audits; not independently recoverable from registered signal metadata
+EESM17,9,9,7409,17.127818,7.0859765,42.961263,13.982994,18.841949,15.650764,1,200,Cz,Cz to mastoids (recon.),128,Curated earlier acquisition audits; not independently recoverable from registered signal metadata
+EESM23,17,10,13598,8.5600824,8.2659215,47.227533,16.436241,19.510222,14.706537,104,250,Average,Avg. to M1/M2 (recon.),128,Archived session inventory: 17 selected sessions at 250 Hz
+ISRUC_III,10,10,8889,20.440994,14.039825,30.127123,22.893464,12.498594,18.943575,0,200,Selected cross-mastoid derivations,"Cross-mastoid, direct",128,Curated earlier acquisition audits; not independently recoverable from registered signal metadata
+RichSleep,24,24,29352,11.188335,26.618288,41.032979,12.9429,8.217498,23.07089,1,200,Selected cross-mastoid derivations,"Cross-mastoid, direct",128,Curated earlier acquisition audits; not independently recoverable from registered signal metadata
+Surrey,19,19,26619,32.390398,7.7688869,34.712048,11.709681,13.418986,10.094056,20,128 (11); 256 (8),Selected cross-mastoid derivations,"Cross-mastoid, direct",128,Curated earlier acquisition audits; not independently recoverable from registered signal metadata

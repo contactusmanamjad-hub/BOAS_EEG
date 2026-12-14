@@ -1,0 +1,6 @@
+model,participants,full_harmed,partial_harmed,rescued_by_partial,newly_harmed_by_partial,partial_improved,partial_worsened,partial_unchanged
+bigru,101,55,30,25,0,71,30,0
+cnn,101,50,27,23,0,74,27,0
+deep_frozen,101,43,31,13,1,70,31,0
+tiny,101,26,20,9,3,81,20,0
+sleepdg,101,37,22,15,0,79,22,0

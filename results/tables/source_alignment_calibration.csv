@@ -1,0 +1,6 @@
+Alpha,Clean F1 (%),Objective (%),Gain (pp),Clean change (pp),Eligible,Near best,Selected
+0,74.487612,73.733023,0,0,False,False,False
+0.25,74.534502,74.026771,0.29374821,0.046890146,True,False,False
+0.5,74.498825,74.322923,0.58989968,0.011212488,True,True,True
+0.75,74.496713,74.456189,0.72316607,0.0091010153,True,True,False
+1,74.496308,74.478263,0.74523986,0.0086959054,True,True,False

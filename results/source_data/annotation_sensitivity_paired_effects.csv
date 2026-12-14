@@ -1,0 +1,13 @@
+scenario,contrast,gain_pp,conditional_ci_low_pp,conditional_ci_high_pp,improved,participants,bootstrap_replicates,bootstrap_seed,covariance_refitted
+strict_qc,partial_vs_raw,2.739129888,1.777933399,3.738188405,71,101,20000,2025,False
+strict_qc,partial_vs_full,3.025727456,2.300215442,3.690305443,93,101,20000,2025,False
+strict_qc,bigru_vs_deep_partial,0.5796435509,-0.5165705262,1.659960416,58,101,20000,2025,False
+strict_qc,proposed_vs_cnn_raw,6.772909981,6.200067856,7.347121374,100,101,20000,2025,False
+exclude_richsleep,partial_vs_raw,3.266554348,2.14198005,4.443024246,58,77,20000,2025,False
+exclude_richsleep,partial_vs_full,2.968696166,2.115460418,3.753511046,69,77,20000,2025,False
+exclude_richsleep,bigru_vs_deep_partial,1.175563776,-0.108404462,2.43287331,54,77,20000,2025,False
+exclude_richsleep,proposed_vs_cnn_raw,7.13703584,6.486221423,7.779649293,77,77,20000,2025,False
+exclude_richsleep_anphy,partial_vs_raw,2.848093279,1.523869446,4.234989544,35,48,20000,2025,False
+exclude_richsleep_anphy,partial_vs_full,2.945332663,1.950322146,3.846239755,43,48,20000,2025,False
+exclude_richsleep_anphy,bigru_vs_deep_partial,0.4314563413,-1.115194567,1.940433765,29,48,20000,2025,False
+exclude_richsleep_anphy,proposed_vs_cnn_raw,7.128908266,6.365375174,7.854583009,48,48,20000,2025,False

@@ -1,0 +1,7 @@
+scenario,proposed_macro_f1_pct,partial_vs_raw_pp,partial_vs_full_pp,proposed_vs_cnn_raw_pp,cohorts,participants,epochs,full_harmed,partial_harmed,rescued,newly_harmed,partial_vs_raw_ci_low_pp,partial_vs_raw_ci_high_pp,partial_vs_full_ci_low_pp,partial_vs_full_ci_high_pp
+strict_qc,64.10057328,2.739129888,3.025727456,6.772909981,6,101,110060,55,30,25,0,1.777933399,3.738188405,2.300215442,3.690305443
+isruc_tail_trimmed,64.05214172,2.752197078,3.054999181,6.767621213,,,,,,,,,,,
+exclude_richsleep,65.91959888,3.266554348,2.968696166,7.13703584,5,77,80708,37,19,18,0,2.14198005,4.443024246,2.115460418,3.753511046
+exclude_epctl23,64.22670421,2.790955633,3.016389737,6.812727048,,,,,,,,,,,
+epctl23_minus30,64.12948138,2.739651832,3.030383397,6.781719522,,,,,,,,,,,
+exclude_richsleep_anphy,64.71321259,2.848093279,2.945332663,7.128908266,4,48,56515,25,13,12,0,1.523869446,4.234989544,1.950322146,3.846239755

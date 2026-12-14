@@ -1,0 +1,11 @@
+seed,scope,model,condition,group,epochs,predicted_N2_pct,predicted_N3_pct
+7,all_10,bigru,partial,both_N3,1840,88.20652174,11.79347826
+7,nonidentical_sequences_only,bigru,partial,both_N3,1360,87.57352941,12.42647059
+42,all_10,bigru,partial,both_N3,1840,87.5,12.44565217
+42,nonidentical_sequences_only,bigru,partial,both_N3,1360,86.76470588,13.16176471
+99,all_10,bigru,partial,both_N3,1840,93.47826087,6.467391304
+99,nonidentical_sequences_only,bigru,partial,both_N3,1360,93.30882353,6.617647059
+123,all_10,bigru,partial,both_N3,1840,89.72826087,10.16304348
+123,nonidentical_sequences_only,bigru,partial,both_N3,1360,90,9.852941176
+2025,all_10,bigru,partial,both_N3,1840,86.84782609,12.82608696
+2025,nonidentical_sequences_only,bigru,partial,both_N3,1360,85.36764706,14.19117647

@@ -1,0 +1,5 @@
+contrast,gain_pp,cohort_ci_low_pp,cohort_ci_high_pp,positive_cohorts,cohorts,loo_min_pp,loo_max_pp,bootstrap_samples,covariance_refitted
+Partial vs raw,2.7391299,1.3322836,4.1855773,6,6,2.2513548,3.2665543,46656,False
+Partial vs full,3.0257275,2.3281894,3.8087759,6,6,2.6814392,3.2840937,46656,False
+BiGRU vs frozen DeepSleepNet (P),0.57964355,-1.36304,2.5223271,4,6,-0.13482644,1.1807342,46656,False
+BiGRU (P) vs CNN (R),6.77291,5.7624634,7.9691426,6,6,6.2421644,7.1370358,46656,False

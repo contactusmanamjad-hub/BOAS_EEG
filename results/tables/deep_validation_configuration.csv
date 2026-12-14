@@ -1,0 +1,4 @@
+configuration,mean (%),SD (pp)
+original,69.232697,2.9545498
+reduced_encoder_lr,70.875667,2.671914
+frozen_encoder,82.492557,1.0459162

@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software in your research, please cite it using the following metadata."
+title: "Cross-Dataset EEG Sleep Staging Using Lightweight Residual Temporal Modeling and Source-Calibrated Partial Covariance Alignment"
+type: software
+authors:
+  - given-names: Hafiz Muhammad Usman
+    family-names: Amjad
+  - given-names: Muhammad
+    family-names: Irfan
+  - given-names: Soomin
+    family-names: Jeon
+version: "1.0.0"
+abstract: "Cross-dataset EEG sleep staging using lightweight residual temporal modeling and source-calibrated partial covariance alignment."
+keywords:
+  - EEG
+  - Sleep staging
+  - Deep learning
+  - Domain adaptation
+  - Covariance alignment
+  - BiGRU
+license: Apache-2.0
+repository-code: "https://github.com/contactusmanamjad-hub/BOAS_EEG"

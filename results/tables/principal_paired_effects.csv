@@ -1,0 +1,9 @@
+Contrast,Gain (pp),Conditional 95% CI (pp),Improved
+BiGRU partial vs. raw,2.74,"[1.78, 3.74]",71/101
+BiGRU partial vs. full,3.03,"[2.30, 3.69]",93/101
+CNN partial vs. raw,2.23,"[1.56, 2.93]",74/101
+BiGRU vs. CNN (partial),4.54,"[3.89, 5.12]",99/101
+BiGRU partial vs. CNN raw,6.77,"[6.20, 7.35]",100/101
+BiGRU vs. TinySleepNet (partial),5.98,"[4.39, 7.58]",75/101
+BiGRU vs. SleepDG (partial),4.44,"[3.38, 5.48]",88/101
+BiGRU vs. selected DeepSleepNet (partial),0.58,"[-0.52, 1.66]",58/101

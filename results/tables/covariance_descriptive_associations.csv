@@ -1,0 +1,16 @@
+scope,n,feature,outcome,spearman_rho
+six_cohort_means_descriptive,6,own_source_cov_distance,raw,-0.028571429
+six_cohort_means_descriptive,6,own_source_cov_distance,partial,-0.085714286
+six_cohort_means_descriptive,6,own_source_cov_distance,partial_gain_pp,0.82857143
+six_cohort_means_descriptive,6,own_source_corr_distance,raw,-0.028571429
+six_cohort_means_descriptive,6,own_source_corr_distance,partial,-0.085714286
+six_cohort_means_descriptive,6,own_source_corr_distance,partial_gain_pp,0.82857143
+six_cohort_means_descriptive,6,donor_source_cov_distance,raw,0.25714286
+six_cohort_means_descriptive,6,donor_source_cov_distance,partial,0.14285714
+six_cohort_means_descriptive,6,donor_source_cov_distance,partial_gain_pp,0.77142857
+six_cohort_means_descriptive,6,own_donor_cov_distance,raw,-0.48571429
+six_cohort_means_descriptive,6,own_donor_cov_distance,partial,-0.54285714
+six_cohort_means_descriptive,6,own_donor_cov_distance,partial_gain_pp,0.42857143
+six_cohort_means_descriptive,6,full_transform_departure,raw,-0.48571429
+six_cohort_means_descriptive,6,full_transform_departure,partial,-0.25714286
+six_cohort_means_descriptive,6,full_transform_departure,partial_gain_pp,0.37142857

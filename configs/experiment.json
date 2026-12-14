@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "project": "BOAS_EEG",
+  "task": "Five-stage EEG sleep staging",
+  "source_dataset": "BOAS",
+  "external_datasets": [
+    "ANPHY",
+    "EESM17",
+    "EESM23",
+    "ISRUC_III",
+    "RichSleep",
+    "Surrey"
+  ],
+  "signal": {
+    "sampling_frequency_hz": 128,
+    "epoch_duration_seconds": 30,
+    "samples_per_epoch": 3840,
+    "channels": [
+      "F3-A2",
+      "F4-A1",
+      "C3-A2",
+      "C4-A1",
+      "O1-A2",
+      "O2-A1"
+    ],
+    "stage_names": [
+      "Wake",
+      "N1",
+      "N2",
+      "N3",
+      "REM"
+    ],
+    "stage_codes": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "seeds": [
+    7,
+    42,
+    99,
+    123,
+    2025
+  ],
+  "models": {
+    "cnn": {
+      "name": "CNN",
+      "parameters": 87909
+    },
+    "bigru": {
+      "name": "CNN + BiGRU",
+      "parameters": 170986,
+      "proposed": true
+    },
+    "tiny": {
+      "name": "Adapted TinySleepNet",
+      "parameters": 1493509
+    },
+    "deep_frozen": {
+      "name": "Adapted DeepSleepNet",
+      "parameters": 22182661,
+      "selection": "frozen_encoder"
+    },
+    "sleepdg": {
+      "name": "Adapted SleepDG backbone",
+      "parameters": 3428869
+    }
+  },
+  "historical_model": "deep",
+  "alignment": {
+    "raw": 0.0,
+    "partial": 0.5,
+    "full": 1.0,
+    "proposed": "partial",
+    "calibration": "source validation",
+    "target_labels_used": false,
+    "target_donors_exclude_evaluated_participant": true
+  },
+  "source_split": {
+    "grouping": "participant",
+    "train_recordings": 92,
+    "validation_recordings": 19,
+    "test_recordings": 17,
+    "train_epochs": 85527,
+    "validation_epochs": 17187,
+    "test_epochs": 17045
+  },
+  "external_evaluation": {
+    "recordings": 108,
+    "cohort_specific_participants": 101,
+    "original_epochs": 110084,
+    "clock_only_epochs": 110091,
+    "strict_qc_epochs": 110060,
+    "primary_reported_population": "strict_qc",
+    "primary_metric": "macro_f1",
+    "aggregation": "participant-balanced within cohort, equal cohort weighting, five-seed mean",
+    "analysis_status": "exploratory",
+    "strict_qc_scope": "post hoc Surrey-specific QC"
+  },
+  "data_paths": {
+    "raw_source": "data/raw/BOAS",
+    "raw_external": "data/raw/external",
+    "processed_source": "data/processed/boas_epochs",
+    "processed_external": "data/processed/external_paper2_reprocessed",
+    "source_split": "data/splits/subject_split_pid_grouped.csv"
+  }
+}

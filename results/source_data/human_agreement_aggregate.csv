@@ -1,0 +1,3 @@
+scope,participants,epochs,accuracy,macro_f1,kappa,scorer1_n3,scorer1_n3_to_scorer2_n2,n3_to_n2_pct
+all_10,10,8889,0.883676454,0.876502377,0.8505282811,2035,195,9.582309582
+nonidentical_sequences_only,7,6124,0.8311561071,0.8084541895,0.7802793113,1555,195,12.54019293

@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "purpose": "Frozen publication metadata audit evidence, separate from immutable experiment registry. PSG acquisition CSV records local sidecar inspection; external native rates are curated unless separately supported.",
+  "files": {
+    "archive/publication_evidence/revision_02/boas_recording_manifest.csv": "304524a0f1397a4b07634ab466ed91d2643d84276466d20fadd32d7464caa0e2",
+    "archive/publication_evidence/revision_02/boas_preprocessing_manifest.csv": "e8be5e81cf3ead4fb1472a497bb8e290f917fe02550d71d3aef645f3d69e0251",
+    "archive/publication_evidence/revision_02/boas_psg_acquisition.csv": "4663f219690866e65c45e1f92d39a2122367002b52fcd49fef89e590dd3cfe0b",
+    "archive/publication_evidence/revision_02/eesm23_session_inventory.csv": "65209f18a638f6764a552003c794981224dbb9477b3297bed7a34e47d5fadc4c"
+  }
+}

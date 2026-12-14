@@ -1,0 +1,5 @@
+Partition,Participants,Recordings,Epochs
+Training,70,92,85527
+Validation,15,19,17187
+Test,15,17,17045
+Total,100,128,119759

@@ -1,0 +1,9 @@
+model,phase,instantiated_parameters,inference_parameters,optimized_parameters,frozen_parameters,inactive_parameters,dropout_rates
+cnn,epoch,87909,87909,87909,0,0,0.4
+bigru,temporal,170986,170986,83077,87909,0,0.15
+mlp,temporal,170994,170994,83085,87909,0,0.15
+tiny,joint,1493509,1493509,1493509,0,0,0.5
+deep_pretrain,pretrain,22197386,811141,811141,0,21386245,0.5
+deep_original,joint,22197386,22182661,22182661,0,14725,0.5
+deep_frozen,joint,22197386,22182661,21386245,796416,14725,0.5
+sleepdg,joint,3428869,3428869,3428869,0,0,0.1

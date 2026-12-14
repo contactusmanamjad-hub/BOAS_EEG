@@ -1,0 +1,7 @@
+Model,Phase,Active parameters,Optimized parameters,LR,Batch,Max epochs / patience
+CNN,epoch,87909,87909,1e-03,32 ep.,30 / 6
+CNN--BiGRU,temporal,170986,83077,3e-04,1 seg.,35 / 8
+TinySleepNet,joint,1493509,1493509,3e-04,16 seq.,50 / 10
+DeepSleepNet (pretraining),pretrain,811141,811141,3e-04,128 ep.,30 / 8
+DeepSleepNet (frozen),joint,22182661,21386245,3e-04,16 seq.,50 / 10
+SleepDG backbone,joint,3428869,3428869,3e-04,16 seq.,50 / 10

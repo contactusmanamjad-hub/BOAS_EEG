@@ -1,0 +1,7 @@
+comparison,condition,gain_pp,conditional_ci_low_pp,conditional_ci_high_pp,improved,cohorts_improved
+bigru_partial_vs_frozen,raw,2.7273136,1.4028365,4.1558822,63,4
+bigru_matched_vs_frozen,raw,-0.011816297,-1.5575667,1.5401402,47,3
+bigru_partial_vs_frozen,partial,0.57964355,-0.51657053,1.6599604,58,4
+bigru_matched_vs_frozen,partial,0.57964355,-0.51657053,1.6599604,58,4
+bigru_partial_vs_frozen,full,1.5028105,0.40248801,2.5650401,65,5
+bigru_matched_vs_frozen,full,-1.522917,-2.5282266,-0.49641807,33,2
